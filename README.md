@@ -3,7 +3,7 @@
 This repository hosts the Privacy Policy for the **SubGuard** Android app by Devolysis.
 
 The policy is published via GitHub Pages at:
-**https://yourusername.github.io/subguard-privacy-policy**
+**https://devolysis.github.io/subguard-privacy-policy**
 
 ## App
 
@@ -11,4 +11,4 @@ SubGuard is a subscription tracking app that helps users manage recurring billin
 
 - **Package:** com.devolysis.subguard
 - **Platform:** Android (Google Play Store)
-- **Contact:** abdullah2013120@gmail.com
+- **Contact:** contact@devolysis.com

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — SubGuard</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f9fafb;
+      color: #1a1a2e;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #1a1a2e;
+      color: #fff;
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    header h1 { font-size: 2rem; font-weight: 700; letter-spacing: 0.5px; }
+    header p  { margin-top: 8px; color: #a0aec0; font-size: 0.95rem; }
+
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 24px 80px;
+    }
+
+    section { margin-bottom: 40px; }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #1a1a2e;
+      border-left: 4px solid #4CAF50;
+      padding-left: 12px;
+      margin-bottom: 14px;
+    }
+
+    p { margin-bottom: 12px; color: #374151; }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 12px;
+    }
+
+    ul li {
+      padding: 6px 0 6px 20px;
+      position: relative;
+      color: #374151;
+    }
+
+    ul li::before {
+      content: "•";
+      color: #4CAF50;
+      font-weight: bold;
+      position: absolute;
+      left: 0;
+    }
+
+    a { color: #4CAF50; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .updated {
+      display: inline-block;
+      background: #e6f4ea;
+      color: #2e7d32;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 32px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      font-size: 0.85rem;
+      color: #9ca3af;
+      border-top: 1px solid #e5e7eb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SubGuard</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<main>
+  <span class="updated">Last updated: May 10, 2025</span>
+
+  <section>
+    <p>
+      SubGuard ("we", "our", or "us") is a subscription tracking app developed by Devolysis.
+      This Privacy Policy explains what information we collect, how we use it, and your rights
+      regarding your data. By using SubGuard, you agree to this policy.
+    </p>
+  </section>
+
+  <section>
+    <h2>1. Information We Collect</h2>
+
+    <p><strong>Account information (via Google Sign-In)</strong></p>
+    <ul>
+      <li>Your Google account email address</li>
+      <li>Your Google display name</li>
+      <li>A unique user ID assigned by Firebase Authentication</li>
+    </ul>
+
+    <p><strong>Subscription data you enter</strong></p>
+    <ul>
+      <li>Subscription name, amount, and billing frequency</li>
+      <li>Next billing date and subscription status</li>
+      <li>Optional notes you attach to a subscription</li>
+      <li>Category assigned to each subscription</li>
+    </ul>
+
+    <p><strong>Payment method data you enter</strong></p>
+    <ul>
+      <li>Payment method name and type (credit card, PayPal, bank account, etc.)</li>
+      <li>Last four digits of a card number (entered manually by you — we do not process payments)</li>
+      <li>Email address associated with a PayPal account (entered manually by you)</li>
+    </ul>
+
+    <p><strong>Device and notification data</strong></p>
+    <ul>
+      <li>Firebase Cloud Messaging (FCM) device token, used solely to deliver billing reminders to your device</li>
+      <li>Your device's local timezone, used to schedule notifications at the correct time</li>
+    </ul>
+
+    <p><strong>App settings</strong></p>
+    <ul>
+      <li>Notification preferences (enabled/disabled, days before billing, notification time)</li>
+      <li>App theme and language preferences</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+      <li>To authenticate you and sync your data across your devices</li>
+      <li>To send you billing reminders and renewal notifications</li>
+      <li>To display spending analytics and summaries within the app</li>
+      <li>To restore your data if you reinstall the app or switch devices</li>
+    </ul>
+    <p>We do not use your data for advertising, profiling, or any purpose beyond operating the app.</p>
+  </section>
+
+  <section>
+    <h2>3. Data Storage and Security</h2>
+    <p>
+      Your data is stored securely using <strong>Google Firebase</strong> (Cloud Firestore),
+      hosted on Google Cloud infrastructure. Data is also cached locally on your device
+      using encrypted local storage (Hive) for offline access.
+    </p>
+    <p>
+      Firebase enforces strict security rules so that each user can only access their own data.
+      We do not have access to your Google account password.
+    </p>
+  </section>
+
+  <section>
+    <h2>4. Data Sharing</h2>
+    <p>We do not sell, rent, or share your personal data with any third parties, except:</p>
+    <ul>
+      <li><strong>Google Firebase / Google Cloud</strong> — for data storage, authentication, and push notifications (governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>)</li>
+    </ul>
+    <p>No other third parties receive your data.</p>
+  </section>
+
+  <section>
+    <h2>5. Data Retention</h2>
+    <p>
+      Your data is retained as long as your account is active. If you delete your account
+      or request deletion, all data associated with your account is permanently removed
+      from our servers within 30 days.
+    </p>
+  </section>
+
+  <section>
+    <h2>6. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li>Access the data we hold about you</li>
+      <li>Request correction of inaccurate data</li>
+      <li>Request deletion of your account and all associated data</li>
+      <li>Export your subscription data (available in-app via the Export feature)</li>
+    </ul>
+    <p>
+      To exercise any of these rights, contact us at
+      <a href="mailto:abdullah2013120@gmail.com">abdullah2013120@gmail.com</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>7. Children's Privacy</h2>
+    <p>
+      SubGuard is not directed at children under the age of 13. We do not knowingly collect
+      personal information from children. If you believe a child has provided us with their
+      information, please contact us and we will delete it promptly.
+    </p>
+  </section>
+
+  <section>
+    <h2>8. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will update the
+      "Last updated" date at the top of this page. Continued use of the app after changes
+      constitutes acceptance of the updated policy.
+    </p>
+  </section>
+
+  <section>
+    <h2>9. Contact Us</h2>
+    <p>
+      If you have any questions about this Privacy Policy, please contact us at:<br />
+      <a href="mailto:abdullah2013120@gmail.com">abdullah2013120@gmail.com</a>
+    </p>
+  </section>
+</main>
+
+<footer>
+  &copy; 2025 Devolysis. All rights reserved.
+</footer>
+
+</body>
+</html>
